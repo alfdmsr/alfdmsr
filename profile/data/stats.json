@@ -6,8 +6,8 @@
     "following": 4
   },
   "allTime": {
-    "contributions": 274,
-    "commits": 242,
+    "contributions": 275,
+    "commits": 243,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
@@ -36,19 +36,26 @@
     },
     {
       "year": 2026,
-      "contributions": 170
+      "contributions": 171
     }
   ],
   "repos": {
-    "total": 31,
+    "total": 28,
     "public": 28,
-    "private": 3,
+    "private": 0,
     "stars": 2,
     "forks": 1,
     "publicLanguages": [
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 85750,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -348,8 +355,8 @@
     ]
   },
   "recent": {
-    "contributions": 170,
-    "commits": 145,
+    "contributions": 171,
+    "commits": 146,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
@@ -1196,12 +1203,12 @@
       },
       {
         "date": "2026-06-07",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 0
       },
       {
         "date": "2026-06-08",
-        "contributionCount": 5,
+        "contributionCount": 4,
         "weekday": 1
       },
       {
@@ -2011,12 +2018,12 @@
       },
       {
         "date": "2026-11-17",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
         "date": "2026-11-18",
-        "contributionCount": 5,
+        "contributionCount": 4,
         "weekday": 3
       },
       {
@@ -2061,12 +2068,12 @@
       },
       {
         "date": "2026-11-27",
-        "contributionCount": 1,
+        "contributionCount": 2,
         "weekday": 5
       },
       {
         "date": "2026-11-28",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
@@ -2106,12 +2113,12 @@
       },
       {
         "date": "2026-12-06",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 0
       },
       {
         "date": "2026-12-07",
-        "contributionCount": 5,
+        "contributionCount": 4,
         "weekday": 1
       },
       {
@@ -2166,24 +2173,31 @@
       },
       {
         "date": "2026-12-18",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 5
       },
       {
         "date": "2026-12-19",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 33,
-        "edges": []
+        "weight": 34,
+        "edges": [
+          {
+            "size": 85750,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 16,
@@ -2320,40 +2334,6 @@
         "weight": 4,
         "edges": [
           {
-            "size": 457209,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 6528,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 1390,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
-            "size": 1520919,
-            "node": {
-              "name": "Jupyter Notebook"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
             "size": 189586,
             "node": {
               "name": "Jupyter Notebook"
@@ -2379,18 +2359,50 @@
         ]
       },
       {
-        "weight": 3,
+        "weight": 4,
         "edges": [
           {
-            "size": 320282,
+            "size": 1520919,
             "node": {
               "name": "Jupyter Notebook"
             }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 457209,
+            "node": {
+              "name": "JavaScript"
+            }
           },
           {
-            "size": 77,
+            "size": 6528,
             "node": {
-              "name": "PureBasic"
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1390,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": []
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 10767,
+            "node": {
+              "name": "Python"
             }
           }
         ]
@@ -2399,9 +2411,15 @@
         "weight": 3,
         "edges": [
           {
-            "size": 512822,
+            "size": 107272,
             "node": {
               "name": "Jupyter Notebook"
+            }
+          },
+          {
+            "size": 8276,
+            "node": {
+              "name": "Python"
             }
           }
         ]
@@ -2421,30 +2439,26 @@
         "weight": 3,
         "edges": [
           {
-            "size": 10767,
+            "size": 512822,
             "node": {
-              "name": "Python"
+              "name": "Jupyter Notebook"
             }
           }
         ]
       },
       {
         "weight": 3,
-        "edges": []
-      },
-      {
-        "weight": 3,
         "edges": [
           {
-            "size": 107272,
+            "size": 320282,
             "node": {
               "name": "Jupyter Notebook"
             }
           },
           {
-            "size": 8276,
+            "size": 77,
             "node": {
-              "name": "Python"
+              "name": "PureBasic"
             }
           }
         ]
