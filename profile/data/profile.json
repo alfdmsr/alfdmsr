@@ -1,0 +1,177 @@
+{
+  "name": "Alif Masrur",
+  "fullName": "Muhammad Alif Dhiyaumasrur",
+  "handle": "alfdmsr",
+  "headline": "Machine Learning & Software Engineer",
+  "tagline": "Where bare metal meets artificial minds — from Transformers to MLOps.",
+  "location": "Purwakarta, Indonesia",
+  "availability": "Open to collaboration",
+  "website": "https://almas.runs-on.dev",
+  "email": "halo.almasrur@gmail.com",
+  "current": {
+    "role": "Mechatronics & AI Engineering Student",
+    "company": "Universitas Pendidikan Indonesia",
+    "since": "2024-09"
+  },
+  "now": "Building end-to-end AI & Edge ML systems — fine-tuning LLMs, deploying serverless inference, and shipping automated MLOps pipelines.",
+  "experience": [
+    {
+      "role": "Google Arcade Facilitator",
+      "company": "Google Cloud Developer Program",
+      "start": "2026-07",
+      "end": "2026-09",
+      "highlights": [
+        "Mentored 50+ students through hands-on Cloud & AI labs",
+        "Guided troubleshooting and built campus developer community"
+      ]
+    },
+    {
+      "role": "ML Engineering Intern",
+      "company": "PT. Astra Honda Motor (AHM)",
+      "start": "2026-07",
+      "end": "2026-08",
+      "highlights": [
+        "End-to-end predictive maintenance for industrial metrology",
+        "MTConnect XML ETL to InfluxDB/PostgreSQL + XGBoost RUL"
+      ]
+    },
+    {
+      "role": "Teaching Assistant & Guest Lecturer",
+      "company": "Universitas Pendidikan Indonesia",
+      "start": "2026-01",
+      "end": "2026-12",
+      "highlights": [
+        "Taught Computational Thinking, Java OOP & Intro to ML",
+        "Supervised Dobot robotic arm practicum across cohorts"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. in Mechatronics & Artificial Intelligence",
+      "school": "Universitas Pendidikan Indonesia",
+      "year": "Expected 2028"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Gold Medal & Runner-Up — Edutalk Fair 2026",
+      "issuer": "Universitas Diponegoro",
+      "year": "2026"
+    },
+    {
+      "name": "Top 10 National Finalist — SIC Batch 7 (Monetra)",
+      "issuer": "Samsung Electronics Indonesia",
+      "year": "2026"
+    },
+    {
+      "name": "Top 20 National Finalist — #GreenGeneration",
+      "issuer": "Nestle Indonesia",
+      "year": "2026"
+    },
+    {
+      "name": "Deep Learning & Transformer-Based NLP",
+      "issuer": "NVIDIA Deep Learning Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Gen AI Engineer — Level Expert (Final Tier)",
+      "issuer": "IDCamp 2025 · Indosat & Dicoding",
+      "year": "2025"
+    },
+    {
+      "name": "AI Engineer Learning Path",
+      "issuer": "DBS Foundation Coding Camp · Dicoding",
+      "year": "2025"
+    },
+    {
+      "name": "Microsoft Elevate Training Center — Final Level",
+      "issuer": "Microsoft Elevate",
+      "year": "2025"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Legal RAG Chatbot",
+      "description": "Indonesian employment law AI: fine-tuned Llama-3-8B (LoRA + GRPO) with hybrid BM25+Vector RRF & Modal GPU.",
+      "stack": ["Llama-3 8B", "Unsloth", "LoRA", "Modal"],
+      "repo": "alfdmsr/Fine-tuned-Chatbot-Tim-Legal-berbasis-RAG",
+      "url": "https://alfdmsr--legal-rag-public-preview-web.us-east.modal.run/"
+    },
+    {
+      "name": "StudioAI — Stable Diffusion",
+      "description": "Stable Diffusion v1.5 pipeline (txt2img, img2img, inpainting, outpainting) serverless on Modal T4 GPU.",
+      "stack": ["PyTorch", "Diffusers", "Modal", "Streamlit"],
+      "repo": "alfdmsr/Image-Generation-with-Stable-Diffusion",
+      "url": "https://alfdmsr--studioai-stable-diffusion-serve-ui.modal.run"
+    },
+    {
+      "name": "Bitcoin Price Forecasting",
+      "description": "24h BTC forecasting (LSTM + custom multi-head attention) served on Vercel via FastAPI & Pure NumPy (~1ms).",
+      "stack": ["TensorFlow", "FastAPI", "NumPy", "Vercel"],
+      "repo": "alfdmsr/Forecasting-Nilai-Bitcoin",
+      "url": "https://forecasting-nilai-bitcoin.vercel.app/"
+    },
+    {
+      "name": "Bandung PM2.5 Forecast",
+      "description": "3-hour air quality forecasting across 5 Bandung stations (94% recall) with FastAPI, Docker & 47 unit tests.",
+      "stack": ["Scikit-learn", "FastAPI", "Docker", "Streamlit"],
+      "repo": "alfdmsr/pm25-forecast-bandung",
+      "url": "https://pm25-bandung.streamlit.app/"
+    },
+    {
+      "name": "Workflow-CI",
+      "description": "Automated end-to-end MLOps CI/CD: model training, MLflow tracking, and Docker Hub builds via GitHub Actions.",
+      "stack": ["MLflow", "Docker", "GitHub Actions"],
+      "repo": "alfdmsr/Workflow-CI",
+      "url": null
+    },
+    {
+      "name": "Transformer from Scratch",
+      "description": "Full Attention Is All You Need architecture built from scratch: multi-head attention, encoder & decoder.",
+      "stack": ["Python", "PyTorch", "NumPy"],
+      "repo": "alfdmsr/transformer",
+      "url": null
+    }
+  ],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 4,
+    "exclude": ["alfdmsr"]
+  },
+  "skillicons": {
+    "ai_ml": "py,pytorch,tensorflow,sklearn,numpy,pandas,mlflow",
+    "systems": "c,cpp,java,fastapi,postgres,mysql,linux",
+    "tools": "docker,githubactions,git,github,vscode,arduino,raspberrypi"
+  },
+  "socials": [
+    {
+      "label": "Portfolio",
+      "url": "https://almas.runs-on.dev",
+      "icon": "website",
+      "handle": "almas.runs-on.dev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alifmasrur345/",
+      "icon": "linkedin",
+      "handle": "in/alifmasrur345"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/alfdmsr",
+      "icon": "github",
+      "handle": "@alfdmsr"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:halo.almasrur@gmail.com",
+      "icon": "email",
+      "handle": "halo.almasrur"
+    }
+  ],
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/alifmasrur345/details/experience/",
+    "certifications": "https://www.linkedin.com/in/alifmasrur345/details/certifications/"
+  }
+}
