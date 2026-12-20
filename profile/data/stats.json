@@ -6,8 +6,8 @@
     "following": 4
   },
   "allTime": {
-    "contributions": 275,
-    "commits": 243,
+    "contributions": 277,
+    "commits": 245,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
@@ -36,7 +36,7 @@
     },
     {
       "year": 2026,
-      "contributions": 171
+      "contributions": 173
     }
   ],
   "repos": {
@@ -355,8 +355,8 @@
     ]
   },
   "recent": {
-    "contributions": 171,
-    "commits": 146,
+    "contributions": 173,
+    "commits": 148,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
@@ -2183,13 +2183,13 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 1,
+        "contributionCount": 3,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 34,
+        "weight": 36,
         "edges": [
           {
             "size": 85750,
