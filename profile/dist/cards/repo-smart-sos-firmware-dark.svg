@@ -3,6 +3,7 @@
 @keyframes rollUp{from{transform:translateY(var(--from,40px))}to{transform:none}}
 @keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes barRise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes lineDraw{from{stroke-dashoffset:var(--len,600)}to{stroke-dashoffset:0}}
 @keyframes pop{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
 @keyframes pulseDot{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes cellIn{from{opacity:0}to{opacity:1}}
@@ -10,6 +11,7 @@
 .roll{animation:rollUp .9s cubic-bezier(.16,1,.3,1) var(--d,0s) both}
 .bar-x{transform-box:fill-box;transform-origin:left center;animation:barGrow .8s cubic-bezier(.22,1,.36,1) var(--d,.1s) both}
 .bar-y{transform-box:fill-box;transform-origin:center bottom;animation:barRise .85s cubic-bezier(.22,1,.36,1) var(--d,.1s) both}
+.line-draw{stroke-dasharray:var(--len,600);stroke-dashoffset:0;animation:lineDraw 1s cubic-bezier(.22,1,.36,1) var(--d,.12s) both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.22,1,.36,1) var(--d,.1s) both}
 .cell{animation:cellIn .35s ease var(--d,0s) both}
 .pulse{animation:pulseDot 2.2s ease-in-out infinite}
