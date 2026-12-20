@@ -3,7 +3,7 @@
   "fullName": "Muhammad Alif Dhiyaumasrur",
   "handle": "alfdmsr",
   "headline": "Machine Learning & Software Engineer",
-  "tagline": "Where bare metal meets artificial minds — from Transformers to MLOps.",
+  "tagline": "Where bare metal meets artificial minds. from Transformers to MLOps.",
   "location": "Purwakarta, Indonesia",
   "availability": "Open to collaboration",
   "website": "https://almas.runs-on.dev",
@@ -13,7 +13,7 @@
     "company": "Universitas Pendidikan Indonesia",
     "since": "2024-09"
   },
-  "now": "Building end-to-end AI & Edge ML systems — fine-tuning LLMs, deploying serverless inference, and shipping automated MLOps pipelines.",
+  "now": "Building end-to-end AI & Edge ML systems, fine-tuning LLMs, deploying serverless inference, and shipping automated MLOps pipelines.",
   "experience": [
     {
       "role": "Google Arcade Facilitator",
@@ -34,16 +34,6 @@
         "End-to-end predictive maintenance for industrial metrology",
         "MTConnect XML ETL to InfluxDB/PostgreSQL + XGBoost RUL"
       ]
-    },
-    {
-      "role": "Teaching Assistant & Guest Lecturer",
-      "company": "Universitas Pendidikan Indonesia",
-      "start": "2026-01",
-      "end": "2026-12",
-      "highlights": [
-        "Taught Computational Thinking, Java OOP & Intro to ML",
-        "Supervised Dobot robotic arm practicum across cohorts"
-      ]
     }
   ],
   "education": [
@@ -54,21 +44,6 @@
     }
   ],
   "certifications": [
-    {
-      "name": "Gold Medal & Runner-Up — Edutalk Fair 2026",
-      "issuer": "Universitas Diponegoro",
-      "year": "2026"
-    },
-    {
-      "name": "Top 10 National Finalist — SIC Batch 7 (Monetra)",
-      "issuer": "Samsung Electronics Indonesia",
-      "year": "2026"
-    },
-    {
-      "name": "Top 20 National Finalist — #GreenGeneration",
-      "issuer": "Nestle Indonesia",
-      "year": "2026"
-    },
     {
       "name": "Deep Learning & Transformer-Based NLP",
       "issuer": "NVIDIA Deep Learning Institute",
