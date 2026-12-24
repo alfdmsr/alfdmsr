@@ -6,8 +6,8 @@
     "following": 4
   },
   "allTime": {
-    "contributions": 287,
-    "commits": 253,
+    "contributions": 289,
+    "commits": 255,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
@@ -36,7 +36,7 @@
     },
     {
       "year": 2026,
-      "contributions": 183
+      "contributions": 185
     }
   ],
   "repos": {
@@ -383,17 +383,12 @@
     ]
   },
   "recent": {
-    "contributions": 183,
-    "commits": 156,
+    "contributions": 185,
+    "commits": 158,
     "prs": 3,
     "issues": 0,
     "reviews": 0,
     "days": [
-      {
-        "date": "2025-12-23",
-        "contributionCount": 0,
-        "weekday": 2
-      },
       {
         "date": "2025-12-24",
         "contributionCount": 0,
@@ -2216,8 +2211,13 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 0,
+        "contributionCount": 2,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-24",
+        "contributionCount": 0,
+        "weekday": 4
       }
     ],
     "languageWeights": [
@@ -2378,29 +2378,6 @@
         "weight": 4,
         "edges": [
           {
-            "size": 457209,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 6528,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 1390,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 4,
-        "edges": [
-          {
             "size": 11053000,
             "node": {
               "name": "Jupyter Notebook"
@@ -2426,43 +2403,59 @@
         ]
       },
       {
-        "weight": 3,
+        "weight": 4,
         "edges": [
           {
-            "size": 320282,
+            "size": 457209,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6528,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1390,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 379695,
             "node": {
               "name": "Jupyter Notebook"
             }
           },
           {
-            "size": 77,
+            "size": 3369,
             "node": {
-              "name": "PureBasic"
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 2380,
+            "node": {
+              "name": "Python"
             }
           }
         ]
       },
       {
         "weight": 3,
-        "edges": [
-          {
-            "size": 512822,
-            "node": {
-              "name": "Jupyter Notebook"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 2650830,
-            "node": {
-              "name": "Jupyter Notebook"
-            }
-          }
-        ]
+        "edges": []
       },
       {
         "weight": 3,
@@ -2474,10 +2467,6 @@
             }
           }
         ]
-      },
-      {
-        "weight": 3,
-        "edges": []
       },
       {
         "weight": 3,
@@ -2500,15 +2489,9 @@
         "weight": 3,
         "edges": [
           {
-            "size": 379695,
+            "size": 2650830,
             "node": {
               "name": "Jupyter Notebook"
-            }
-          },
-          {
-            "size": 3369,
-            "node": {
-              "name": "Python"
             }
           }
         ]
@@ -2517,9 +2500,26 @@
         "weight": 3,
         "edges": [
           {
-            "size": 2380,
+            "size": 512822,
             "node": {
-              "name": "Python"
+              "name": "Jupyter Notebook"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 320282,
+            "node": {
+              "name": "Jupyter Notebook"
+            }
+          },
+          {
+            "size": 77,
+            "node": {
+              "name": "PureBasic"
             }
           }
         ]
@@ -2587,7 +2587,7 @@
       "description": null,
       "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-23"
     },
     {
       "name": "Eksperimen_SML_Alif-Masrur",
@@ -2595,7 +2595,7 @@
       "description": null,
       "language": "Jupyter Notebook",
       "stars": 0,
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-23"
     },
     {
       "name": "CV-UAS-KL09",
@@ -2619,7 +2619,7 @@
     "url": "https://github.com/alfdmsr/Workflow-CI_Alif-Masrur",
     "description": null,
     "language": "Python",
-    "pushedAt": "2026-12-21"
+    "pushedAt": "2026-12-23"
   },
   "projects": {
     "alfdmsr/Fine-tuned-Chatbot-Tim-Legal-berbasis-RAG": {
